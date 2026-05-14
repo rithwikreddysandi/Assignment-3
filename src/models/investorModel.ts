@@ -1,7 +1,6 @@
 import client from "../utility/pgManager";
 
-const invalidTokens: any[] = [];
-
+export const invalidTokens: string[] = [];
 
 
 // CREATE INVESTOR
